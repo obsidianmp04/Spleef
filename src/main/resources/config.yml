@@ -1,0 +1,58 @@
+# Configuration du plugin Spleef
+# Auteur: obsidianmp
+
+# Duree du compte a rebours avant le demarrage d'une partie (en secondes)
+countdown-duration: 10
+
+# Nombre minimum de joueurs par defaut pour une nouvelle arene
+default-min-players: 2
+
+# Nombre maximum de joueurs par defaut pour une nouvelle arene
+default-max-players: 12
+
+# Hauteur Y par defaut sous laquelle un joueur est elimine (pour les nouvelles arenes)
+default-kill-y: 0
+
+# Donner une pelle en diamant avec Efficacite au demarrage
+give-shovel: true
+
+# Messages personnalisables (couleurs via &)
+messages:
+  prefix: "&8[&bSpleef&8] &r"
+  no-permission: "&cVous n'avez pas la permission d'executer cette commande."
+  player-only: "&cCette commande ne peut etre executee que par un joueur."
+  arena-not-found: "&cL'arene &e%arena% &cn'existe pas."
+  arena-already-exists: "&cL'arene &e%arena% &cexiste deja."
+  arena-created: "&aArene &e%arena% &acreee. Configurez le lobby, les spawns et la region."
+  arena-incomplete: "&cL'arene &e%arena% &cest incomplete (lobby, spawns ou region manquant)."
+  arena-list-header: "&bArenes disponibles:"
+  arena-list-entry: "&7- &e%arena% &7(%state%, %players%/%max% joueurs)"
+  arena-list-empty: "&7Aucune arene configuree."
+  lobby-set: "&aLobby global de l'arene &e%arena% &adefini."
+  lobby-spawn-set: "&aLobby d'attente de l'arene &e%arena% &adefini."
+  spawn-added: "&aSpawn de jeu ajoute a l'arene &e%arena% &a(total: %count%)."
+  pos1-set: "&aPosition 1 definie: &e%x%, %y%, %z%"
+  pos2-set: "&aPosition 2 definie: &e%x%, %y%, %z%"
+  region-set: "&aRegion de sol de l'arene &e%arena% &adefinie (%count% blocs)."
+  region-need-selection: "&cVous devez d'abord definir pos1 et pos2 dans le meme monde."
+  config-reloaded: "&aConfiguration et arenes rechargees."
+  join-success: "&aVous avez rejoint l'arene &e%arena% &7(%players%/%max%)."
+  join-already: "&cVous etes deja dans une partie."
+  join-in-progress: "&cUne partie est deja en cours dans cette arene."
+  join-full: "&cCette arene est pleine."
+  leave-success: "&aVous avez quitte la partie."
+  leave-not-in-game: "&cVous n'etes dans aucune partie."
+  player-joined: "&e%player% &7a rejoint &7(%players%/%max%)."
+  player-left: "&e%player% &7a quitte &7(%players%/%max%)."
+  not-enough-players: "&cIl faut au moins &e%min% &cjoueurs pour demarrer."
+  countdown-started: "&aDemarrage dans &e%seconds% &asecondes..."
+  countdown-cancelled: "&cCompte a rebours annule: plus assez de joueurs."
+  game-starting: "&aLa partie commence! Cassez la neige sous les adversaires!"
+  game-started: "&aLa partie a demarre dans l'arene &e%arena%&a."
+  player-eliminated: "&c%player% &7a ete elimine! &7(%remaining% restants)"
+  you-eliminated: "&cVous etes elimine! Vous etes maintenant spectateur."
+  game-winner: "&6%player% &eremporte la partie!"
+  game-no-winner: "&7La partie est terminee sans gagnant."
+  game-stopped: "&cLa partie de l'arene &e%arena% &ca ete arretee."
+  game-force-start: "&aDemarrage force de l'arene &e%arena%&a."
+  usage-header: "&bCommandes Spleef:"
